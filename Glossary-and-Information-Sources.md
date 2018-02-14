@@ -1,4 +1,4 @@
-## Terminology
+# Terminology
 
 Accept  
 Amount  
@@ -21,16 +21,16 @@ User
 Username  
 
 
-## Useful Informational References  
+# Useful Informational References  
 
-# Related Products
+### Related Products
 [Ebay](https://www.ebay.ca/)
 [Fiverr](https://www.fiverr.com/)
 [Kijiji](https://www.kijiji.ca/)
 [Taskrabbit](https://www.taskrabbit.com/)
 
 
-## License
+# License
 
 Copyright 2017 Daniel Cairns, Dinesh Khatwani, Yu Law, Liam McDonald, Louis Moc, Csaba Nagy
 

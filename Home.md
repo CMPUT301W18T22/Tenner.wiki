@@ -9,9 +9,3 @@ In general, a user of the app could be both a task requester and a task provider
 
 1) Requirements Specification:
 Describe, using detailed textual use cases, the tasks for using the application. For easier reference (such as in planning), number the use cases. This information will likely evolve and should be maintained up-to-date in your team wiki throughout the project.
-
-WOW Factor :
-1) Maps - Google Places, Polylines between markers, marker clustering, heatmaps.
-2) Reviews - User rates after bids.
-3) Messages - Opens to text message or opens the phone.
-4) Multiple people.

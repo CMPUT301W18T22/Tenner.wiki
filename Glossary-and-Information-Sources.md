@@ -20,15 +20,23 @@
 
 **Location**: An additional detail belonging to a task that indicates where the task takes place.  
 
-**Profile**: An area where the user can view message and manage their personal settings; defined by a unique username. 
-Provider  
-Requested  
-Requester  
-Status  
-Task  
-Title  
-User  
-Username  
+**Profile**: An area where the user can view message and manage their personal settings; defined by a unique username.   
+
+**Provider**: A user who wishes to bid on and fulfill one or more tasks.  
+
+**Requested**: A task status that indicates that a task has been requested, but has received no bids; the initial task status.
+  
+**Requester**: A user who wishes to pay for a task to be fulfilled.  
+
+**Status**: An attribute of a task that defines its current state. Usually follows path: requested -> bidded -> assigned -> done.  
+
+**Task**: A specific job that a requester would like completed.  
+
+**Title**: The name of a task.
+  
+**User**: An individual using the app. The user could be either a task provider or a task requester, or both, or neither.  
+  
+**Username**: A unique identifier for a specific user profile. Used as a login.    
 
 
 # Useful Informational References  

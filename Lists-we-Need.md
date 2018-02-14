@@ -1,3 +1,14 @@
+AS A REQUESTER:
+- list of my tasks
+- list of my bidded tasks
+- list of bids on each of my tasks
+- list of tasks assigned
+
+AS A PROVIDER:
+- list of requested tasks
+- list of bidded tasks
+- list of tasks assigned
+
 US 01.02.01
 As a task requester, I want to view a list of my tasks, with their titles and statuses.
 

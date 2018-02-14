@@ -31,7 +31,7 @@ Username
 
 # License
 
-Copyright 2018 Daniel Cairns, Dinesh Khatwani, Yu Law, Liam McDonald, Louis Moc and Csaba Nagy.
+Copyright © 2018 Daniel Cairns, Dinesh Khatwani, Yu Law, Liam McDonald, Louis Moc and Csaba Nagy.
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.

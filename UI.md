@@ -13,6 +13,7 @@ List of posted task
 ### Map and List View
 ## Your Task
 Information: Title, Brief Description, Status
+
 Option: Edit, Delete
 
 ## Posted Task
@@ -37,6 +38,7 @@ Order by A-Z / Value / Distance?
 
 # Profile Screen
 Username
+
 Contact information: Phone Number
 
 Editing Option

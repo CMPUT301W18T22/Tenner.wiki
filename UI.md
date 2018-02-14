@@ -29,7 +29,7 @@ Order by A-Z / Value / Distance?
 
 # Post a new Task Screen
 ### Enter info for new task
-Title, Brief Description, and Initial status: requested
+Title, Brief Description, location, image, and Initial status: requested
 ### Task Detail Screen
 
 

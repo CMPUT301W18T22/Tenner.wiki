@@ -11,8 +11,7 @@ List of posted task
 
 
 # Task Screen
-### Two Slide List
-### Map and List View
+### Two Slide List / Map and List View
 ## Your Task
 List of Task
 ### Task Detail Screen
@@ -26,11 +25,11 @@ Order by A-Z / Value / Distance?
 # Post a new Task Screen
 ### Enter info for new task
 Title, Brief Description, and Initial status: requested
+### Task Detail Screen
 
 
 # Bid Screen
-### Two Slide List
-### Map and List View
+### Two Slide List / Map and List View
 ## Your Bid
 
 ## Others Bid
@@ -46,7 +45,6 @@ Username
 Contact information: Phone Number
 
 Editing Option
-
 
 # Task Detail Screen 
 Information: Title, Brief Description, Status

@@ -1,3 +1,8 @@
+# Login Screen
+Enter Infomation
+Create New User
+
+
 # Bottom Buttons
 Home / Task / Post a new Task / Bid / Profile
 
@@ -44,7 +49,7 @@ Username
 
 Contact information: Phone Number
 
-Editing Option
+Option: Edit / Logout
 
 # Task Detail Screen 
 Information: Title, Brief Description, Status

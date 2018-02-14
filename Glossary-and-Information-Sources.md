@@ -1,16 +1,26 @@
 # Terminology
 
-Accept  
-Amount  
-Assigned  
-Bid  
-Bidded  
-Clear  
-Decline  
-Description  
-Done  
-Location  
-Profile  
+**Accept**: Action taken by a task requester when selecting a winning bid on one of their tasks.  
+
+**Amount**: The monetary value of a bid.  
+
+**Assigned**: A task status that indicates that a bid has been accepted and the requester is waiting for the provider to complete the task.   
+
+**Bid**: An offer sent by a task provider to complete a particular task for a given amount.  
+
+**Bidded**: A task status that indicates that at least one bid has been placed on a task by a provider, but no bid has been accepted by the task requester.  
+  
+**Clear**: An action which removes all unaccepted bids from a task.  
+  
+**Decline**: An action taken by a task requester to decline a bid from one of their tasks.  
+  
+**Description**: A text field belonging to a task that explains the task in more detail.  
+  
+**Done**: A task status that indicates that the task has been completed.  
+
+**Location**: An additional detail belonging to a task that indicates where the task takes place.  
+
+**Profile**: An area where the user can view message and manage their personal settings; defined by a unique username. 
 Provider  
 Requested  
 Requester  

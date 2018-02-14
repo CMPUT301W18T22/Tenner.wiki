@@ -23,6 +23,12 @@ Username
 
 ## Useful Informational References  
 
+# Related Products
+[Ebay](https://www.ebay.ca/)
+[Fiverr](https://www.fiverr.com/)
+[Kijiji](https://www.kijiji.ca/)
+[Taskrabbit](https://www.taskrabbit.com/)
+
 
 ## License
 

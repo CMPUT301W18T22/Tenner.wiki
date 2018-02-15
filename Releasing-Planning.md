@@ -21,7 +21,7 @@ Code base of prototype - February 27 - 9
 
     Skeleton Code on UML
 
-    Implement super classes and interfaces (OOP) for Elasticsearch for Searching, Task Basics, and Task Details
+    Functionality - (OOP) for Elasticsearch for Searching, Task Basics, and Task Details
 
     User Login Page and User Profile logic
 
@@ -37,7 +37,9 @@ Requirements Update - March 9
 
 OOP Design and UML referencing - March 9 - 13
 
-Timeline Evaluation and Project part 5 SPRINTS- March 12 - 16
+Timeline Evaluation and Project part 5 -  March 12 - 16
+
+    SPRINT and Agile Design
 
 Licensing, README, Reuse - March 12 - 16
 
@@ -52,7 +54,7 @@ Final Code implementations - March 20 - April 3
 
     Code Reviews and Meetups - March 27
 
-    geolocation, photos, maps, wow factor
+    Functionality - geolocation, photos, maps, wow factor
 
 Documentation - Throughout
 
@@ -67,6 +69,3 @@ JUNIT Testing - April 3 - 5
 Licensing, README, Reuse - March 3-5
 
 Video Demo and Presentation - April 6 - 10
-
-Wow Factor
-

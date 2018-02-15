@@ -14,7 +14,7 @@ The team consists of:
 # Meeting Minutes
 [[Google Document of Lab Meetings Minutes]]
 
-#Wow Factor
+# Wow Factor
 [[Wow Factor|User-Interface-Mockup-and-Storyboard]]
 # Project Part 2
 1. [[Requirements Specification|https://docs.google.com/document/d/1sfeh36MSz2cj7cAJOovC3wWmFyDpmDs8X1WrxEByEhk/edit]]

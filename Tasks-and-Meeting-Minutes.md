@@ -1,4 +1,4 @@
-Daniel - Do requirements for task basics, user profile.
+Daniel - Do requirements for task basics, user profile. **DONE**
 
 Glossary and Information Sources **DONE**
 

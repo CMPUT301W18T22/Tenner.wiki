@@ -1,9 +1,11 @@
 Daniel - Do requirements for task basics, user profile.
+
 Glossary and Information Sources **DONE**
 
 Louis - 
 Do requirements for offline behavior, geolocation and maps, and photographs. **DONE**
-Release planning.
+
+Release planning. **DONE**
 
 Csaba - UI and storyboard.
 

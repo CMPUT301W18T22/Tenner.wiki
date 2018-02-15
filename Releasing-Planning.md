@@ -10,7 +10,9 @@ OOP Design - February 19 - 23
 
 Project Part 4:
 Feedback - February 27
+
 SPRINT and Agile Design - February 27
+
 Code base of prototype - February 27 - 9
     Skeleton Code on UML
     Implement super classes and interfaces (OOP) for Elasticsearch for Searching, Task Basics, and Task Details

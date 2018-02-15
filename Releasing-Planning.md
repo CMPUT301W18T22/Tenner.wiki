@@ -29,6 +29,10 @@ Code base of prototype - February 27 - 9
 
 Code Documentation - Throughout
 
+    javadoc
+
+    Outstanding issues
+
 Requirements Update - March 9
 
 OOP Design and UML referencing - March 9 - 13

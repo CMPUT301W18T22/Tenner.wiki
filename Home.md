@@ -15,7 +15,7 @@ The team consists of:
 [[Google Document of Lab Meetings Minutes]]
 
 # Project Part 2
-1. [[Requirements Specification|Requirements-Specification]]
+1. [[Requirements Specification|https://docs.google.com/document/d/1sfeh36MSz2cj7cAJOovC3wWmFyDpmDs8X1WrxEByEhk/edit]]
 2. [[User Interface Mockup and Storyboard|User-Interface-Mockup-and-Storyboard]]
 3. [[Release Planning|Releasing-Planning]]
 4. [[Glossary and Information Sources|Glossary-and-Information-Sources]]

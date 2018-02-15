@@ -51,9 +51,17 @@ Contact information: Phone Number
 
 Option: Edit / Logout
 
+# Search Screen
+List of Result task with information:
+
+username, title, status, lowest bid so far (if any)
+
 # Task Detail Screen 
 Information: Title, Brief Description, Status
 ### Your Task
 Option: Edit, Delete
 ### Posted Task
 Option: Add Bid
+
+# Edit Profile Screen
+Edit the contact information

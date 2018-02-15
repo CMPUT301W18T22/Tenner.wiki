@@ -1,10 +1,15 @@
 Project Part 3
 
 Feedback - ?
+
 SPRINT and Agile Design - February 19
+
 OOP Design - February 19 - 23
+
     UML Drafts - February 19
+
     UML Final Review - February 23
+
 
 ***
 

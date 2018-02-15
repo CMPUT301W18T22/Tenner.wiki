@@ -15,7 +15,7 @@ The team consists of:
 [[Google Document of Lab Meetings Minutes]]
 
 # Wow Factor
-[[Wow Factor|Wow-Factor]]
+[[Wow Factor|WOW-Factor]]
 
 # Project Part 2
 1. [[Requirements Specification|https://docs.google.com/document/d/1sfeh36MSz2cj7cAJOovC3wWmFyDpmDs8X1WrxEByEhk/edit]]

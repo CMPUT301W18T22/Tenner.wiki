@@ -1,8 +1,6 @@
 Project Part 3
 
-Feedback - ?
-
-SPRINT and Agile Design - February 19
+SPRINT and Agile Design and Feedback - February 19
 
 OOP Design - February 19 - 23
 

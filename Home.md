@@ -8,13 +8,13 @@ The team consists of:
 * Liam Mcdonald (ldmcdona)
 * Dinesh Khatwani (khatwani)
 
-# Reference Documentation
+# 1) Reference Documentation
 [[User Stories|User-Stories]]
 
-# Meeting Minutes
-[[Google Document of Lab Meetings Minutes]]
+# 2) Meeting Minutes and Current Tasks
+[[Tasks and Meeting Minutes|Tasks-and-Meeting-Minutes]]
 
-# Wow Factor
+# 3) Current Wow Factor
 [[Wow Factor|WOW-Factor]]
 
 # Project Part 2

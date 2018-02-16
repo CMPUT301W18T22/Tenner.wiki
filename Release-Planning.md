@@ -8,6 +8,8 @@ OOP Design - February 19 - 23
 
     UML Final Review - February 23
 
+Unit Test Development - February 19-23
+
 
 ***
 
@@ -22,8 +24,10 @@ Code base of prototype - February 27 - 9
     Skeleton Code on UML
 
     Functionality - (OOP) for Elasticsearch for Searching, Task Basics, and Task Details
+* Use Cases 1-6, 11, 12
 
     User Login Page and User Profile logic
+* Use Cases 7-10
 
     Activities, UI, UX Functionality
 
@@ -43,6 +47,8 @@ Timeline Evaluation and Project part 5 -  March 12 - 16
 
 Licensing, README, Reuse - March 12 - 16
 
+JUNIT Testing - March 12 - 16
+
 
 ***
 
@@ -55,6 +61,8 @@ Final Code implementations - March 20 - April 3
     Code Reviews and Meetups - March 27
 
     Functionality - geolocation, photos, maps, wow factor
+
+* Use Cases 13 - 32
 
 Documentation - Throughout
 

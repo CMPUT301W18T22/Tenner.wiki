@@ -19,6 +19,7 @@ The team consists of:
 
 # Project Part 2
 1. [[Requirements Specification|Use-Cases]]
-2. [[User Interface Mockup and Storyboard|User-Interface-Mockup-and-Storyboard]]
-3. [[Release Planning|Release-Planning]]
-4. [[Glossary and Information Sources|Glossary-and-Information-Sources]]
+2. [[User Interface Mockup|User-Interface-Mockup]]
+3. [[Storyboard|Storyboard]]
+4. [[Release Planning|Release-Planning]]
+5. [[Glossary and Information Sources|Glossary-and-Information-Sources]]

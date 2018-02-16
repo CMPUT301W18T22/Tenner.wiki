@@ -11,6 +11,6 @@ Csaba - UI and storyboard.
 
 Calvin - UI and storyboard.
 
-Liam - Do requirements for task details, task bidding.
+Liam - Do requirements for task details, task bidding. **DONE**
 
-Dinesh - Do requirements for task done, task assigned.
+Dinesh - Do requirements for task done, task assigned. **DONE**

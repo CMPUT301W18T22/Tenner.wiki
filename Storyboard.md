@@ -1,3 +1,4 @@
+<a href="https://github.com/CMPUT301W18T22/Tenner/tree/master/doc">Storyboard Files Repository</a>
 <h1>Assigning Bidder</h1>
 <img src="https://imgur.com/cWmx39B.png">
 <h1>Make Bid</h1>

@@ -1,1 +1,1 @@
-![Bidding](https://imgur.com/cWmx39B)
+[Imgur](https://i.imgur.com/cWmx39B.jpg)

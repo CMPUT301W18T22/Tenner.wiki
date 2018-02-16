@@ -19,7 +19,7 @@ The team consists of:
 
 # Project Part 2
 1. [[Requirements Specification|Use-Cases]]
-2. [[User Interface Mockup|User-Interface-Mockup]]
+2. [[User Interface Mockup|https://github.com/CMPUT301W18T22/Tenner/blob/master/doc/storyboard/Tenner_Storyboard.pdf]]
 3. [[Storyboard|Storyboard]]
 4. [[Release Planning|Release-Planning]]
 5. [[Glossary and Information Sources|Glossary-and-Information-Sources]]

@@ -2,9 +2,15 @@
 <img src="https://imgur.com/cWmx39B.png">
 <h1>Make Bid</h1>
 <img src="https://imgur.com/YQ0Fxzg.png">
+<h1>Edit Profile</h1>
 <img src="https://imgur.com/YTcjd89.png">
+<h1>Login</h1>
 <img src="https://imgur.com/qZFfc1y.png">
+<h1>Logout</h1>
 <img src="https://imgur.com/GRW3SpM.png">
+<h1>Post Task</h1>
 <img src="https://imgur.com/X0gWm0S.png">
+<h1>Search</h1>
 <img src="https://imgur.com/EOeHAjb.png">
+<h1>Task Features</h1>
 <img src="https://imgur.com/68Bl92d.png">

@@ -23,11 +23,9 @@ Code base of prototype - February 27 - 9
 
     Skeleton Code on UML
 
-    Functionality - (OOP) for Elasticsearch for Searching, Task Basics, and Task Details
-* Use Cases 1-6, 11, 12
+    Functionality - (OOP) for Elasticsearch for Searching, Task Basics, and Task Details (Use Cases 1-6, 11, 12)
 
-    User Login Page and User Profile logic
-* Use Cases 7-10
+    User Login Page and User Profile logic (Use Cases 7-10)
 
     Activities, UI, UX Functionality
 
@@ -60,9 +58,9 @@ Final Code implementations - March 20 - April 3
 
     Code Reviews and Meetups - March 27
 
-    Functionality - geolocation, photos, maps, wow factor
+    Functionality - task bidding, assignment and completion (Use Cases 13-23)
 
-* Use Cases 13 - 32
+    Functionality - geolocation, photos, maps, wow factor (Use Cases 24-32)
 
 Documentation - Throughout
 

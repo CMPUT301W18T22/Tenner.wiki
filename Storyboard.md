@@ -1,6 +1,6 @@
 <h1>Assigning Bidder</h1>
 <img src="https://imgur.com/cWmx39B.png">
-
+<h1>Make Bid</h1>
 <img src="https://imgur.com/YQ0Fxzg.png">
 <img src="https://imgur.com/YTcjd89.png">
 <img src="https://imgur.com/qZFfc1y.png">

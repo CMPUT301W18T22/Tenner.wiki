@@ -20,5 +20,5 @@ The team consists of:
 # Project Part 2
 1. [[Requirements Specification|https://docs.google.com/document/d/1sfeh36MSz2cj7cAJOovC3wWmFyDpmDs8X1WrxEByEhk/edit]]
 2. [[User Interface Mockup and Storyboard|User-Interface-Mockup-and-Storyboard]]
-3. [[Release Planning|Releasing-Planning]]
+3. [[Release Planning|Release-Planning]]
 4. [[Glossary and Information Sources|Glossary-and-Information-Sources]]

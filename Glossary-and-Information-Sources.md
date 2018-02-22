@@ -18,7 +18,9 @@
   
 **Done**: A task status that indicates that the task has been completed.  
 
-**Location**: An additional detail belonging to a task that indicates where the task takes place.  
+**Location**: An additional detail belonging to a task that indicates where the task takes place. 
+
+**Post**: An action by a Provider to set up a new Task 
 
 **Profile**: An area where the user can view message and manage their personal settings; defined by a unique username.   
 

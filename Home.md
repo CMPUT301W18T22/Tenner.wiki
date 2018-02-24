@@ -23,3 +23,9 @@ The team consists of:
 3. [[Storyboard|Storyboard]]
 4. [[Release Planning|Release-Planning]]
 5. [[Glossary and Information Sources|Glossary-and-Information-Sources]]
+
+
+# Project Part 3
+1. [[Feedback|]]
+2. [[Object Oriented Analysis and Design|https://github.com/CMPUT301W18T22/Tenner/blob/master/doc/Class%20Diagram%20PNG.png]]
+3. [[Unit Testing|]]

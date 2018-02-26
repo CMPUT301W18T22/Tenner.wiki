@@ -1,18 +1,19 @@
 # Active Issues
 
-1. Button & Menu Names - getting clarification.  
-2. Fix Related Artifacts Sections - in progress, low priority.  
-3. Use Case 6 Interpretation - to discuss, high priority.
-4. Confirm and Link Constraints - in progress, medium priority.
-5. Use Case 11 Implementation - to discuss, high priority.
-6. Vague Use Cases - in progress, medium priority.
-7. Use Case 24 Synchronization Fix - in progress, high priority.
+ISSUE 1. Button & Menu Names - getting clarification.  
+ISSUE 2. Fix Related Artifacts Sections - in progress, low priority.  
+ISSUE 3. Use Case 6 Interpretation - to discuss, high priority.  
+ISSUE 4. Confirm and Link Constraints - in progress, medium priority.  
+ISSUE 5. Use Case 11 Implementation - to discuss, high priority.  
+ISSUE 6. Vague Use Cases - in progress, medium priority.  
 
+ISSUE 8. Add Storyboard Action Labels - in progress, low priority.  
 
-8. Add Storyboard Action Labels - in progress, low priority.
+ISSUE 9. Define more precise timeline - to discuss, high priority.  
 
+# Resolved Issues
 
-9. Define more precise timeline - to discuss, high priority.
+ISSUE 7. Use Case 24 Synchronization Fix - fixed 02/26.   
 
 ## Part 2 Feedback
 

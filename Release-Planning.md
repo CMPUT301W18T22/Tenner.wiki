@@ -1,4 +1,4 @@
-Project Part 3
+# Project Part 3
 
 SPRINT and Agile Design and Feedback - February 19
 
@@ -13,7 +13,7 @@ Unit Test Development - February 19-23
 
 ***
 
-Project Part 4:
+# Project Part 4:
 
 Feedback - February 27
 
@@ -50,7 +50,7 @@ JUNIT Testing - March 12 - 16
 
 ***
 
-Project Part 5:
+# Project Part 5:
 
 Feedback - March 20
 

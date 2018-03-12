@@ -27,5 +27,5 @@ The team consists of:
 
 # Project Part 3
 1. [[Addressing Feedback|Feedback-and-Response]]
-2. [[Object Oriented Analysis and Design|Object-Oriented-Analysis-&-Design]]
+2. [Object Oriented Analysis & Design](https://github.com/CMPUT301W18T22/Tenner/wiki/Object-Oriented-Analysis-&-Design)
 3. Unit Testing -- See Respository

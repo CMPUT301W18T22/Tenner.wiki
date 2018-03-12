@@ -11,9 +11,15 @@ ISSUE 8. Add Storyboard Action Labels - in progress, low priority.
 
 ISSUE 9. Define more precise timeline - to discuss, high priority.  
 
+
+ISSUE 10. Location class fix in UML - in progress, low priority.  
+
+ISSUE 12. Unit tests need attention - in progress, high priority.
+
 # Resolved Issues
 
 ISSUE 7. Use Case 24 Synchronization Fix - fixed 02/26.   
+ISSUE 11. UML Not in Wiki - fixed 03/12. 
 
 ## Part 2 Feedback
 
@@ -58,3 +64,43 @@ frames (for example: task basics in week 1, task details in week 2, etc
 
 ### Glossary
 • Good
+
+
+
+## Part 3 Feedback
+
+### OOAD (3/3)
+**ISSUE 10** Location class missing address instance variable in UML (it is in the code)  
+Excellent UML. Well-organized and fully detailed.  
+**ISSUE 11** Your UML should appear in your wiki, not in the code section of GitHub.  
+
+### Unit Testing (0/1)
+**ISSUE 12**  
+• BidTest class - You only test Java’s predefined getters and setters. You do not need to test basic
+getters and setters.  
+• TaskTest class - Again, many getters and setters are being tested. Some additional tests, but not
+convincing.  
+• LocationTest class - You only test Java’s basic getters and setters.  
+• UserTest class - You only test Java’s basic getters and setters.  
+
+**• Your tests do not run. I can see you are missing essential constructors!**  
+
+o You do not have a bid constructor in your Bid class, yet you call a constructor in
+TaskTest.testGetBid()  
+o In TaskTest.testGetBid(), you call a constructor for a bid with no parameters, yet
+the bid class has 3 instance variables. You need to handle how these instance
+variables are set within the constructor in the Bid class. In your
+TaskTest.testGetBid() method, you try to access these variables to check their
+equality to those for returnedBid, but you have not set them!  
+o You do not have a Task constructor in your Task class, yet you call a constructor
+in TaskTest.testGetBid()  
+o The same thing applies to the following methods:
+* § TaskTest.testDeleteBid()
+* § TaskTest.testAddBid()
+* § TaskTest.testHasBid()
+* § TaskTest.testGetLocation()
+* § TaskTest.testSetLocation()
+* § … (plus many more)
+
+Individual Task and Peer Review Forms (-0.5/0)
+**• Only five members submitted peer review forms. One member did not submit.**

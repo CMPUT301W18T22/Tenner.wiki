@@ -1,6 +1,6 @@
 # Active Issues
 
-ISSUE 1. Button & Menu Names - getting clarification.  
+ISSUE 1. Button & Menu Names - in progress, medium priority.
 ISSUE 2. Fix Related Artifacts Sections - in progress, low priority.  
 ISSUE 3. Use Case 6 Interpretation - to discuss, high priority.  
 ISSUE 4. Confirm and Link Constraints - in progress, medium priority.  

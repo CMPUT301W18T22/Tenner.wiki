@@ -1,1 +1,1 @@
-* ListView Adapters based on: https://guides.codepath.com/android/Using-a-BaseAdapter-with-ListView
+* [ListView Adapters](https://guides.codepath.com/android/Using-a-BaseAdapter-with-ListView) based on code by Adegeye Mayowa retrieved 02/05/2018

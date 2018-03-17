@@ -1,12 +1,5 @@
 # Active Issues
 
-ISSUE 1. Button & Menu Names - in progress, medium priority.  
-ISSUE 2. Fix Related Artifacts Sections - in progress, low priority.  
-ISSUE 3. Use Case 6 Interpretation - to discuss, high priority.  
-ISSUE 4. Confirm and Link Constraints - in progress, medium priority.  
-ISSUE 5. Use Case 11 Implementation - to discuss, high priority.  
-ISSUE 6. Vague Use Cases - in progress, medium priority.  
-
 ISSUE 8. Add Storyboard Action Labels - in progress, low priority.  
 
 ISSUE 9. Define more precise timeline - to discuss, high priority.  
@@ -18,6 +11,12 @@ ISSUE 12. Unit tests need attention - in progress, high priority.
 
 # Resolved Issues
 
+ISSUE 1. Button & Menu Names - fixed 03/17  
+ISSUE 2. Fix Related Artifacts Sections - fixed 03/17  
+ISSUE 3. Use Case 6 Interpretation - fixed (removed) 03/17  
+ISSUE 4. Confirm and Link Constraints - fixed 03/17 
+ISSUE 5. Use Case 11 Implementation - fixed 03/17  
+ISSUE 6. Vague Use Cases - fixed 03/17 
 ISSUE 7. Use Case 24 Synchronization Fix - fixed 02/26.   
 ISSUE 11. UML Not in Wiki - fixed 03/12. 
 

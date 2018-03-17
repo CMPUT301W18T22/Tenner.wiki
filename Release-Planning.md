@@ -47,6 +47,10 @@ Licensing, README, Reuse - March 12 - 16
 
 JUNIT Testing - March 12 - 16
 
+### Use Cases Complete:
+
+_DO WE EVEN HAVE ANY??_
+
 
 ***
 

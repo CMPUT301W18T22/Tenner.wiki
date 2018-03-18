@@ -16,6 +16,7 @@ app.gradle - reference my app.gradle as I added the jest http client needed to r
              I added "compile 'io.searchbox:jest-droid:2.0.1'" in dependencies.
 
 Ignore below***
+
 https://www.programcreek.com/java-api-examples/?api=io.searchbox.client.JestClient
 
 {include=[*.jar],dir=libs}

@@ -39,4 +39,4 @@ The team consists of:
 5. [Object Oriented Design](https://github.com/CMPUT301W18T22/Tenner/wiki/Object-Oriented-Analysis-&-Design)
 6. [[Release Planning|Release-Planning]]  
 7. [[Reuse Statement|Reuse-Statement]]  
-8. [[ElasticSearch Notes Louis|ElasticSearch-Notes---Louis]
+8. [[ElasticSearch Notes Louis|ElasticSearch-Notes-Louis]

@@ -29,7 +29,7 @@ Code base of prototype - February 27 - 9 - DONE
 
     Activities, UI, UX Functionality
 
-Code Documentation - Throughout
+Code Documentation
 
     javadoc
 

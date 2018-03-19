@@ -34,7 +34,7 @@ The team consists of:
 # Project Part 4
 1. [[Addressing Feedback|Feedback-and-Response]]  
 2. Code Base of Prototype -- See Repository  
-3. Code Documentation -- See Repository**  
+3. Code Documentation -- See Repository  
 4. Test Cases -- See Repository  
 5. [Object Oriented Design](https://github.com/CMPUT301W18T22/Tenner/wiki/Object-Oriented-Analysis-&-Design)
 6. [[Release Planning|Release-Planning]]  

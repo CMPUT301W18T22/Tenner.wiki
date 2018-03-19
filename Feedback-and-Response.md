@@ -2,7 +2,7 @@
 
 ISSUE 8. Add Storyboard Action Labels - in progress, low priority.  
 
-ISSUE 9. Define more precise timeline - to discuss, high priority.  
+ISSUE 9. Define more precise timeline - ongoing, high priority.  
 
 ISSUE 12. Unit tests need attention - in progress, high priority.
 

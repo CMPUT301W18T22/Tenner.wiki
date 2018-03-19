@@ -21,19 +21,19 @@ SPRINT and Agile Design - February 27 - DONE
 
 Code base of prototype - February 27 - 9 - DONE
 
-    Skeleton Code on UML - DONE
+    Skeleton Code on UML
 
-    Functionality - (OOP) for Elasticsearch for Searching, Task Basics, and Task Details (Use Cases 1-6, 11, 12)  - DONE
+    Functionality - (OOP) for Elasticsearch for Searching, Task Basics, and Task Details (Use Cases 1-6, 11, 12)
 
-    User Login Page and User Profile logic (Use Cases 7-10) - DONE
+    User Login Page and User Profile logic (Use Cases 7-10)
 
-    Activities, UI, UX Functionality - DONE
+    Activities, UI, UX Functionality
 
-Code Documentation - Throughout - DONE
+Code Documentation - Throughout
 
     javadoc
 
-    Outstanding issues - DONE
+    Outstanding issues
 
 Requirements Update - March 9 - DONE
 

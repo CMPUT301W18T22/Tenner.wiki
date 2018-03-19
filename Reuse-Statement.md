@@ -1,2 +1,2 @@
 * [ListView Adapters](https://guides.codepath.com/android/Using-a-BaseAdapter-with-ListView) based on code by Adegeye Mayowa retrieved 02/05/2018
-* [Bottom Navigation Helper Class } (https://stackoverflow.com/questions/41649494/how-to-remove-icon-animation-for-bottom-navigation-view-in-android) Nabeel K
+* [Bottom Navigation Helper Class] (https://stackoverflow.com/questions/41649494/how-to-remove-icon-animation-for-bottom-navigation-view-in-android) Nabeel K

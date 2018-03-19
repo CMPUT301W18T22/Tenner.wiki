@@ -32,6 +32,7 @@ The team consists of:
 
 
 # Project Part 4
+*** [[Notes for TA!!!|ElasticSearch-Notes---Louis]]
 1. [[Addressing Feedback|Feedback-and-Response]]  
 2. Code Base of Prototype -- See Repository  
 3. Code Documentation -- See Repository  

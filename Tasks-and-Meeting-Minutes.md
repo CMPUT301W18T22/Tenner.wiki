@@ -38,6 +38,7 @@ Louis - Elastic search, unit testing(not intent), wiki updates(wow factor, use c
 
 Daniel - Entity class constructors, class adapters, wiki updates(wow factor, use cases, reuse, feedback) - **DONE**
 
-Liam and Dinesh - ?
+Liam - ?
+Dinesh - ?
 
 # Part 5

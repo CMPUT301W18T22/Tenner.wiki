@@ -4,9 +4,6 @@ ISSUE 8. Add Storyboard Action Labels - in progress, low priority.
 
 ISSUE 9. Define more precise timeline - to discuss, high priority.  
 
-
-ISSUE 10. Location class fix in UML - in progress, low priority.  
-
 ISSUE 12. Unit tests need attention - in progress, high priority.
 
 # Resolved Issues
@@ -17,7 +14,8 @@ ISSUE 3. Use Case 6 Interpretation - fixed (removed) 03/17
 ISSUE 4. Confirm and Link Constraints - fixed 03/17  
 ISSUE 5. Use Case 11 Implementation - fixed 03/17  
 ISSUE 6. Vague Use Cases - fixed 03/17  
-ISSUE 7. Use Case 24 Synchronization Fix - fixed 02/26.   
+ISSUE 7. Use Case 24 Synchronization Fix - fixed 02/26.  
+ISSUE 10. Location class fix in UML - fixed 03/18    
 ISSUE 11. UML Not in Wiki - fixed 03/12.  
 
 ## Part 2 Feedback

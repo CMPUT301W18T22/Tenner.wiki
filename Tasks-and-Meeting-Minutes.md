@@ -28,16 +28,13 @@ March 13 Lab - Missing Dinesh -> Discussions on who's implementing adapter, acti
 March 7 Meeting -> Discussion on bottom custom navbar and partial implementations.
 March 19 Meeting -> Final merge for prototype with signup, login, home, and task activities with elastic search.
 
-Louis - 
-Do requirements for offline behavior, geolocation and maps, and photographs. **DONE**
-
-Release planning. **DONE**
+Tasks:
 
 Csaba - Login and Signup Activity. **DONE**
 
 Calvin - Home and Task Activity. **DONE**
 
-Louis - Elastic search, unit testing(not intent), wiki updates(wow factor, use cases, reuse, feedback, and meeting minutes) - **DONE**
+Louis - Elastic search, unit testing(not intent), wiki updates(wow factor, use cases, reuse, feedback, release planning update and meeting minutes) - **DONE**
 
 Daniel - Entity class constructors, class adapters, wiki updates(wow factor, use cases, reuse, feedback) - **DONE**
 

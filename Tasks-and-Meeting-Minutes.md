@@ -21,6 +21,7 @@ Dinesh - Do requirements for task done, task assigned. **DONE**
 # Part 4
 
 February 27 Lab -> Discussions on navbar custom implementation
+
 March 6 Lab - Missing Louis
 March 13 Lab - Missing Dinesh -> Discussions on who's implementing adapter, activity, and elastic search classes.
 

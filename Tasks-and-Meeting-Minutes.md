@@ -39,6 +39,6 @@ Louis - Elastic search, unit testing(not intent), wiki updates(wow factor, use c
 Daniel - Entity class constructors, class adapters, wiki updates(wow factor, use cases, reuse, feedback) - **DONE**
 
 Liam - ?
-Dinesh - ?
+Dinesh - Bid fragment activity and task user interface **DONE** 
 
 # Part 5

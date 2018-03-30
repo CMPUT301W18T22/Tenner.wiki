@@ -4,7 +4,7 @@ ISSUE 8. Add Storyboard Action Labels - in progress, low priority.
 
 ISSUE 9. Define more precise timeline - ongoing, high priority.  
 
-ISSUE 12. Unit tests need attention - in progress, high priority.
+
 
 # Resolved Issues
 
@@ -17,6 +17,7 @@ ISSUE 6. Vague Use Cases - fixed 03/17
 ISSUE 7. Use Case 24 Synchronization Fix - fixed 02/26.  
 ISSUE 10. Location class fix in UML - fixed 03/18    
 ISSUE 11. UML Not in Wiki - fixed 03/12.  
+ISSUE 12. Unit tests need attention - fixed 03/30.  
 
 ## Part 2 Feedback
 

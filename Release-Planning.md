@@ -49,18 +49,19 @@ JUNIT Testing - March 12 - 16
 
 ### Use Cases Complete:
 
-_DO WE EVEN HAVE ANY??_
-
+UC01 and UC 02
 
 ***
 
 # Project Part 5:
 
-Feedback - March 20
+Feedback - April 4
 
-Final Code implementations - March 20 - April 3
+Final Code implementations - March 20 - April 6
 
     Code Reviews and Meetups - March 27
+
+    Functionality not completed in part 5 (Use Cases 3-12)
 
     Functionality - task bidding, assignment and completion (Use Cases 13-23)
 
@@ -70,7 +71,6 @@ Documentation - Throughout
 
     javadoc
 
-    Outstanding issues
 
 Requirements Update - March 27
 

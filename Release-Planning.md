@@ -49,7 +49,7 @@ JUNIT Testing - March 12 - 16
 
 ### Use Cases Complete:
 
-UC01 and UC 02
+UC01 and UC02
 
 ***
 
@@ -78,3 +78,7 @@ Requirements Update - March 27
 Licensing, README, Reuse - March 3-5
 
 Video Demo and Presentation - April 6 - 10
+
+### Use Cases Complete:
+
+UC01 to UC32

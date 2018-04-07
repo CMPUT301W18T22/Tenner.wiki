@@ -67,14 +67,13 @@ Final Code implementations - March 20 - April 6
 
     Functionality - geolocation, photos, maps, wow factor (Use Cases 24-32)
 
+JUNIT Testing - March 29 - April 5
+
 Documentation - Throughout
 
     javadoc
 
-
 Requirements Update - March 27
-
-JUNIT Testing - April 3 - 5
 
 Licensing, README, Reuse - March 3-5
 

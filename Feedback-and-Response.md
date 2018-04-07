@@ -4,6 +4,10 @@ ISSUE 8. Add Storyboard Action Labels - in progress, low priority.
 
 ISSUE 9. Define more precise timeline - ongoing, high priority.  
 
+ISSUE 13. Add short description in javadoc for all methods - in progress, medium priority.  
+ISSUE 14. Improve Unit Test - in progress, high priority.  
+ISSUE 15. Write Good Intent Tests - in progress, high priority.  
+ISSUE 16. Revamp release plan - in progress, medium priority.  
 
 
 # Resolved Issues
@@ -102,3 +106,18 @@ o The same thing applies to the following methods:
 
 Individual Task and Peer Review Forms (-0.5/0)
 **• Only five members submitted peer review forms. One member did not submit.**
+
+## Part 4 Feedback
+
+###Code Documentation  
+**ISSUE 13** Some of your Javadoc is missing a short description; please add this all your methods for project part 5.  
+
+###Test Cases  
+**ISSUE 14**• Unit tests mostly getters/setters.
+**ISSUE 15**• No intent tests.
+
+Release Planning (0.5/1)
+**ISSUE 16** • Unrealistic planning. You are covering use cases 13 – 32 in the final phase of the project.
+You are doing JUnit testing in the final phase. The work should have been split up better
+between phases, tackling harder use cases in project part 4 and continuously doing JUnit
+testing, rather than leaving so many (potentially harder) use cases to the final project part.

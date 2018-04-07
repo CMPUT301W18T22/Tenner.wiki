@@ -61,7 +61,7 @@ Final Code implementations - March 20 - April 6
 
     Code Reviews and Meetups - March 27
 
-    Functionality not completed in part 5 (Use Cases 3-12)
+    Functionality not completed by the end of part 4 (Use Cases 3-11)
 
     Functionality - task bidding, assignment and completion (Use Cases 13-23)
 

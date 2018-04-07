@@ -109,14 +109,14 @@ Individual Task and Peer Review Forms (-0.5/0)
 
 ## Part 4 Feedback
 
-###Code Documentation  
+### Code Documentation  
 **ISSUE 13** Some of your Javadoc is missing a short description; please add this all your methods for project part 5.  
 
-###Test Cases    
+### Test Cases    
 **ISSUE 14**• Unit tests mostly getters/setters.  
 **ISSUE 15**• No intent tests.  
 
-Release Planning (0.5/1)  
+### Release Planning 
 **ISSUE 16** • Unrealistic planning. You are covering use cases 13 – 32 in the final phase of the project.
 You are doing JUnit testing in the final phase. The work should have been split up better
 between phases, tackling harder use cases in project part 4 and continuously doing JUnit

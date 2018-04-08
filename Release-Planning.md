@@ -49,7 +49,7 @@ JUNIT Testing - March 12 - 16
 
 ### Use Cases Complete:
 
-UC01 and UC02
+UC 08, UC 09, UC 10
 
 ***
 
@@ -81,4 +81,7 @@ Video Demo and Presentation - April 6 - 10
 
 ### Use Cases Complete:
 
-UC01 to UC32
+UC 01 to UC 12  
+UC 20, UC 21  
+UC 25 to UC 30
+UC X1

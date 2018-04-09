@@ -1,8 +1,8 @@
 <a href="https://github.com/CMPUT301W18T22/Tenner/tree/master/doc">Storyboard Files Repository</a>
 <h1>Assigning Bidder</h1>
-<img src="https://imgur.com/cWmx39B.png">
+<img src="https://raw.githubusercontent.com/CMPUT301W18T22/Tenner/master/doc/storyboard/flow/Assigning%20Bidder.png">
 <h1>Make Bid</h1>
-<img src="https://imgur.com/YQ0Fxzg.png">
+<img src="https://raw.githubusercontent.com/CMPUT301W18T22/Tenner/master/doc/storyboard/flow/Bidding.png">
 <h1>Edit Profile</h1>
 <img src="https://imgur.com/YTcjd89.png">
 <h1>Login</h1>

@@ -1,13 +1,6 @@
 # Active Issues
 
-
-
-
-
-
-
-ISSUE 15. Write Good Intent Tests - in progress, high priority.  
-
+ISSUE 15. Write Good Intent Tests - requires large scale changes to implementations, not completed by deadline.
 
 
 # Resolved Issues

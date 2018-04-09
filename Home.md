@@ -42,5 +42,13 @@ The team consists of:
 7. [[Reuse Statement|Reuse-Statement]]  
 8. [[ElasticSearch Notes Louis|ElasticSearch-Notes---Louis]]
 
-# Project Part 5
-1. [[Reuse Statement|Reuse-Statement]]  
+# Project Part 5  
+1. [[Addressing Feedback|Feedback-and-Response]]  
+2. Code Base of Prototype -- See Repository  
+3. Code Documentation -- See Repository  
+4. Test Cases -- See Repository  
+5. [[Requirements Specification|Use-Cases]]  
+6. [Object Oriented Design](https://github.com/CMPUT301W18T22/Tenner/wiki/Object-Oriented-Analysis-&-Design)  
+7. [[Release Planning|Release-Planning]]  
+8. [[Reuse Statement|Reuse-Statement]]  
+10.  [Promotional Video](https://www.youtube.com/watch?v=lib7EhFRSLU&feature=youtu.be)

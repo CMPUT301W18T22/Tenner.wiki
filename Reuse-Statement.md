@@ -13,5 +13,5 @@
 * [Android Convert Image From Path](https://stackoverflow.com/questions/16804404/create-a-bitmap-drawable-from-file-path) CodeShadow
 * [Android Check Network](https://developer.android.com/training/monitoring-device-state/connectivity-monitoring.html#DetermineType) Google
 * [Android Places](https://developers.google.com/places/android-api/autocomplete) Google
-* [Android UI Fragment Background] (https://stackoverflow.com/questions/11692162/android-change-background-color-of-fragment?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa) Adam
+* [Android UI Fragment Background](https://stackoverflow.com/questions/11692162/android-change-background-color-of-fragment?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa) Adam
 * [Android Clickable Markers](https://stackoverflow.com/questions/14226453/google-maps-api-v2-how-to-make-markers-clickable?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa) Pavel Dudka

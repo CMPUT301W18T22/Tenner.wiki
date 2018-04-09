@@ -51,4 +51,4 @@ The team consists of:
 6. [Object Oriented Design](https://github.com/CMPUT301W18T22/Tenner/wiki/Object-Oriented-Analysis-&-Design)  
 7. [[Release Planning|Release-Planning]]  
 8. [[Reuse Statement|Reuse-Statement]]  
-10.  [Promotional Video](https://www.youtube.com/watch?v=0sRKApH6Q28)
+10.  [Promotional Video](https://youtu.be/guG6_DP0Uzg)

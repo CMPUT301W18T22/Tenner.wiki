@@ -25,7 +25,7 @@ ISSUE 10. Location class fix in UML - fixed 03/18
 ISSUE 11. UML Not in Wiki - fixed 03/12.  
 ISSUE 12. Unit tests need attention - fixed 03/30.  
 ISSUE 13. Add short description in javadoc for all methods - fixed 04/09.  
-ISSUE 14. Improve Unit Test - fixed 04/08. 
+ISSUE 14. Improve Unit Test - fixed 04/08.  
 ISSUE 16. Revamp release plan - fixed 04/09.
 
 ## Part 2 Feedback

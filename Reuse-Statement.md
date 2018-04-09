@@ -1,3 +1,7 @@
 * [ListView Adapters](https://guides.codepath.com/android/Using-a-BaseAdapter-with-ListView) based on code by Adegeye Mayowa retrieved 02/05/2018
 * [Swipe Menu List View](https://github.com/baoyongzhang/SwipeMenuListView) baoyongzhang
-* [Fragment Navigator](https://github.com/Aspsine/FragmentNavigator) Aspsine 
+* [Fragment Navigator](https://github.com/Aspsine/FragmentNavigator) Aspsine
+* [Android Notifications Build](https://developer.android.com/training/notify-user/build-notification.html)
+* [Android Notifications Receive](https://developer.android.com/training/notify-user/build-notification.html)
+* [Android Notifications Client](https://firebase.google.com/docs/cloud-messaging/android/client)
+* [Android Notifications Send Messages](https://firebase.google.com/docs/cloud-messaging/admin/send-messages)

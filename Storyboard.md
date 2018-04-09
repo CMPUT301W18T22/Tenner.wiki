@@ -4,14 +4,16 @@
 <h1>Make Bid</h1>
 <img src="https://raw.githubusercontent.com/CMPUT301W18T22/Tenner/master/doc/storyboard/flow/Bidding.png">
 <h1>Edit Profile</h1>
-<img src="https://imgur.com/YTcjd89.png">
+<img src="https://raw.githubusercontent.com/CMPUT301W18T22/Tenner/master/doc/storyboard/flow/Edit%20Profile.png">
 <h1>Login</h1>
-<img src="https://imgur.com/qZFfc1y.png">
+<img src="https://raw.githubusercontent.com/CMPUT301W18T22/Tenner/master/doc/storyboard/flow/Login.png">
 <h1>Logout</h1>
-<img src="https://imgur.com/GRW3SpM.png">
+<img src="https://raw.githubusercontent.com/CMPUT301W18T22/Tenner/master/doc/storyboard/flow/Logout.png">
 <h1>Post Task</h1>
-<img src="https://imgur.com/X0gWm0S.png">
+<img src="https://raw.githubusercontent.com/CMPUT301W18T22/Tenner/master/doc/storyboard/flow/Post%20Task.png">
 <h1>Search</h1>
-<img src="https://imgur.com/EOeHAjb.png">
+<img src="https://raw.githubusercontent.com/CMPUT301W18T22/Tenner/master/doc/storyboard/flow/Search.png">
 <h1>Task Features</h1>
-<img src="https://imgur.com/68Bl92d.png">
+<img src="https://raw.githubusercontent.com/CMPUT301W18T22/Tenner/master/doc/storyboard/flow/Task%20Features.png">
+<h1>Task Page</h1>
+<img src="https://raw.githubusercontent.com/CMPUT301W18T22/Tenner/master/doc/storyboard/flow/Task%20Page.png">

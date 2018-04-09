@@ -41,3 +41,6 @@ The team consists of:
 6. [[Release Planning|Release-Planning]]  
 7. [[Reuse Statement|Reuse-Statement]]  
 8. [[ElasticSearch Notes Louis|ElasticSearch-Notes---Louis]]
+
+# Project Part 5
+1. [[Reuse Statement|Reuse-Statement]]  

@@ -5,4 +5,4 @@
 * [Android Notifications Receive](https://firebase.google.com/docs/cloud-messaging/android/receive) Google
 * [Android Notifications Client](https://firebase.google.com/docs/cloud-messaging/android/client) Google
 * [Android Notifications Send Messages](https://firebase.google.com/docs/cloud-messaging/admin/send-messages) Google
-* [Android Check For Internet](https://developer.android.com/training/monitoring-device-state/connectivity-monitoring.html#DetermineType)
+* [Android Check For Internet](https://developer.android.com/training/monitoring-device-state/connectivity-monitoring.html#DetermineType) Google

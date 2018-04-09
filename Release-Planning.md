@@ -81,7 +81,7 @@ Video Demo and Presentation - April 6 - 10
 
 ### Use Cases Complete:
 
-UC 01 to UC 12  
-UC 20, UC 21  
+UC 01 to UC 13  
+UC 15, UC 20, UC 21  
 UC 25 to UC 30  
 UC X1
